@@ -1,0 +1,22 @@
+# Conservative publication allowlist: review each addition explicitly.
+# Ignoring a file does not remove it from existing Git history.
+*
+!/.gitignore
+!/README.md
+!/README_sleep_stage_ROBUST_V3.md
+!/requirements_sleep_stage_ADVANCED_V4.txt
+!/requirements_sleep_stage_ROBUST_V3.txt
+!/sleep_stage_research_pipeline_ADVANCED_V4.py
+!/sleep_stage_research_pipeline_ADVANCED_V4_2.py
+!/sleep_stage_research_pipeline_ROBUST_V3.py
+!/download_sleep_edf_retry.py
+!/run_sleep_stage_ADVANCED_V4.sh
+!/run_sleep_full_gpu.sh
+!/fix_tensorflow_gpu.sh
+!/sleep_stage_research_pipeline_ROBUST_V3_PACKAGE/
+!/sleep_stage_research_pipeline_ROBUST_V3_PACKAGE/README_sleep_stage_ROBUST_V3.md
+!/sleep_stage_research_pipeline_ROBUST_V3_PACKAGE/requirements_sleep_stage_ROBUST_V3.txt
+!/sleep_stage_research_pipeline_ROBUST_V3_PACKAGE/sleep_stage_research_pipeline_ROBUST_V3.py
+!/docs/
+!/docs/GITHUB_PREPARATION.md
+!/docs/upload-manifest.csv
